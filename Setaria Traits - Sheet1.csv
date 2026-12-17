@@ -1,0 +1,7 @@
+wt/bko,sample_num,leaf thickness (um) mean,leaf thickness (um) sd,interveinal distance (center) (um) mean,interveinal distance (center) (um) sd,interveinal distance (bundle) (um) mean,interveinal distance (bundle) (um) sd,stomata gc length (um) mean,stomata gc length (um) sd,stomata ct,stomata area (mm2),stomatal density (ct/mm2),mesophyll porosity
+bko,1,159.045,8.906,111.431,15.201,66.273,10.595,28.13,3.47,21,242.8928,0.08645789418,0.2890983189
+bko,2,149.587,17.877,118.306,11.517,62.786,7.085,25.958,3.511,25,256.2048,0.09757818745,0.2942499197
+bko,3,,,,,,,,,,,#DIV/0!,
+wt,1,194.288,9.402,130.262,10.024,70.113,7.574,25.403,4.453,26,297.7792,0.08731301582,0.2952517986
+wt,2,,,,,,,,,,,#DIV/0!,
+wt,3,,,,,,,,,,,#DIV/0!,
