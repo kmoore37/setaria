@@ -17,7 +17,8 @@ ggplot(data=setaria, mapping = aes(x=wt.bko, y=leaf.thickness..um..mean))+
    geom_errorbar(
     aes(ymin = leaf.thickness..um..mean - leaf.thickness..um..sd, ymax = leaf.thickness..um..mean + leaf.thickness..um..sd),
     width = 0.2 
-  ) 
+  )+ 
+  labs(title = "Leaf Thickness Means", y="Thickness Mean (um)", x="Gene Presence")
 
 #fig 2
 ggplot(data=setaria, mapping = aes(x=wt.bko, y=interveinal.distance..center...um..mean
@@ -41,17 +42,15 @@ geom_errorbar(
   ) 
 
 #fig 4
-ggplot(data=setaria, mapping = aes(x=wt.bko, y=(interveinal.distance..center...um..mean - interveinal.distance..bundle...um..mean
+ggplot(data=setaria, mapping = aes(x=wt.bko, y=(interveinal.distance..center...um..mean - interveinal.distance..bundle...um..mean)
 ))+
   theme_bw() +
-  geom_point() 
+  geom_point()
 
-#fig 5
-ggplot(data=setaria, mapping = aes(x=wt.bko, y=stomatal.density..ct.mm2.
-))+
+# fig 5
+ggplot(data = setaria, mapping = aes(x = wt.bko, y = stomatal.density..ct.mm2.)) +
   theme_bw() +
-  geom_point() 
-
+  geom_point()
 
 #fig 6
 ggplot(data=setaria, mapping = aes(x=wt.bko, y=mesophyll.porosity
