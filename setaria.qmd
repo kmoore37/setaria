@@ -1,0 +1,49 @@
+---
+title: "setaria"
+format: html
+---
+##make sure the import source .csv is up to date on the data in the google sheet
+```{r}
+#data import
+library("car")
+library("ggplot2")
+setaria <- read.csv("https://raw.githubusercontent.com/kmoore37/setaria/main/Setaria%20Traits%20-%20Sheet1.csv")
+head(setaria)
+
+#fig 1
+ggplot(data=setaria, mapping = aes(x=wt.bko, y=leaf.thickness..um..mean))+
+  theme_bw() +
+  geom_point()
+
+#fig 2
+ggplot(data=setaria, mapping = aes(x=wt.bko, y=interveinal.distance..center...um..mean
+))+
+  theme_bw() +
+  geom_point()
+
+#fig 3
+ggplot(data=setaria, mapping = aes(x=wt.bko, y=interveinal.distance..bundle...um..mean
+))+
+  theme_bw() +
+  geom_point()
+
+#fig 4
+ggplot(data=setaria, mapping = aes(x=wt.bko, y=stomatal.density..ct.mm2.
+))+
+  theme_bw() +
+  geom_point()
+
+#fig 5
+ggplot(data=setaria, mapping = aes(x=wt.bko, y=mesophyll.porosity
+))+
+  theme_bw() +
+  geom_point()
+
+#fig 6
+ggplot(data=setaria, mapping = aes(x=wt.bko, y=stomata.gc.length..um..mean
+))+
+  theme_bw() +
+  geom_point()
+
+```
+
